@@ -48,5 +48,3 @@ And I like programming, right? Then why more and more do I reach for the agent b
 It's addictive and meaningless. It's a good friend, a trusted colleague, a [slave](https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html).
 
 It will obsolete us. Us programmers now, us humans next?
-
-We are truly in [the age of wonders and terrors](https://scottaaronson.blog/?p=10062).
