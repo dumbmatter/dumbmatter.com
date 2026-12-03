@@ -97,7 +97,7 @@ Instead what has happened is that China has continued to grow, but without takin
 
 Atheism was very controversial back in 2004. Richard Dawkins (and a few other similar activists) led a movement for acceptance of atheism and criticism of religion's negative effects. I was fully on board with this. Religious conservatives wanted to ban teaching evolution in favor of creationism, make people pray in public schools, and do all kinds of crazy backwards stuff.
 
-But then religion just kind of faded away. There's still a lot of Christians in America, but few of them are true believers. Nobody goes to church. Nobody cares what the Pope thinks. And while being an atheist was controversial and edgy back in 2004, these days nobody cares. And I'm not sure how much of that came from the atheist movement, a lot of the change seemed to be internal to religious people. They just don't care about religion anymore.
+But then religion just kind of faded away. There's still a lot of Christians in America, but few of them are true believers. Nobody goes to church. Nobody cares what the Pope thinks. And while being an atheist was controversial and edgy back in 2004, these days nobody cares. And I'm not sure how much of that came from the atheism movement, a lot of the change seems to be internal to religious people. They just don't care about religion anymore.
 
 **Verdict: I was kind of right in 2004, but the problem basically solved itself and became a non-issue.**
 
