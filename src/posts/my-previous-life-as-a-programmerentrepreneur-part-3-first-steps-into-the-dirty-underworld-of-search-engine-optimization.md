@@ -50,17 +50,17 @@ title: "My previous life as a programmer/entrepreneur - Part 3: First steps into
 
 <ol id="commentlist">
 
-    <li class="comment even thread-even depth-1" id="comment-702">
-    <p>Took a look around the site and found this series. Interesting. I'll probably check for future installments.</p>
-    <p><cite>Comment by Crow &#8212; October 13, 2011 @ <a href="#comment-702">2:46 am</a></cite> </p>
-    </li>
+<li class="comment even thread-even depth-1" id="comment-702">
+<p>Took a look around the site and found this series. Interesting. I'll probably check for future installments.</p>
+<p><cite>Comment by Crow &#8212; October 13, 2011 @ <a href="#comment-702">2:46 am</a></cite> </p>
+</li>
 
-    <li class="comment odd alt thread-odd thread-alt depth-1" id="comment-326529">
-    <p>Really enjoying your stories.<br />
+<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-326529">
+<p>Really enjoying your stories.<br />
 I pretty much learned a similar lesson with a game I made with Unity and I had Unity ads in it for monetization. I happened to have a bunch of different devices laying around my house so I installed my game on all of them and I would play my game like crazy for it to show ads. For a while I made some money and then Unity found me out and banned me for life 🙁<br />
 Tough pill to swallow but valuable lesson to learn.</p>
-    <p><cite>Comment by <a href='http://iballup.com' rel='external nofollow' class='url'>Nelly</a> &#8212; October 14, 2016 @ <a href="#comment-326529">2:34 pm</a></cite> </p>
-    </li>
+<p><cite>Comment by <a href='http://iballup.com' rel='external nofollow' class='url'>Nelly</a> &#8212; October 14, 2016 @ <a href="#comment-326529">2:34 pm</a></cite> </p>
+</li>
 
 
 </ol>

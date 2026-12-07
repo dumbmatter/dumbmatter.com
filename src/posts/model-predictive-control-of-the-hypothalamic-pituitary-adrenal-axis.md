@@ -47,8 +47,8 @@ title: Model predictive control of the hypothalamic-pituitary-adrenal axis
 
 <ol id="commentlist">
 
-    <li class="comment even thread-even depth-1" id="comment-122248">
-    <p>Dear Jeremy,<br />
+<li class="comment even thread-even depth-1" id="comment-122248">
+<p>Dear Jeremy,<br />
 This blog is very interesting and inspired me to react.<br />
 Recently I published a paper about the application of control theory<br />
 in the hypothalamus pituitary thyroid axis (HPT) which is illustrative,<br />
@@ -56,8 +56,8 @@ correct and practical for clinical applications.<br />
 Could we develop a discussion about this subject?<br />
 Best regards,</p>
 <p>Simon L Goede</p>
-    <p><cite>Comment by Simon &#8212; April 7, 2014 @ <a href="#comment-122248">3:11 am</a></cite> </p>
-    </li>
+<p><cite>Comment by Simon &#8212; April 7, 2014 @ <a href="#comment-122248">3:11 am</a></cite> </p>
+</li>
 
 
 </ol>

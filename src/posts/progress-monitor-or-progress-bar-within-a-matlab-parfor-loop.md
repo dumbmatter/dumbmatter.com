@@ -110,20 +110,20 @@ You should thank commenter <a href="#comment-773">Ben Aernouts</a> for helping m
 <h2 id="comments">8 archived comments &raquo;</h2>
 
 <ol id="commentlist">
-    <li class="comment even thread-even depth-1" id="comment-680">
-    <p>Hey Jeremy,</p>
+<li class="comment even thread-even depth-1" id="comment-680">
+<p>Hey Jeremy,</p>
 <p>I found this while Googling for something similar. I ran into a problem while trying to run this, though, in which a test loop of mine would finish, but the indicator would be around 50%. I think it may have been that two or more processors were trying to read/write to the file at the same time. Did you happen to encounter something like that?</p>
 <p>The way I fixed it for my particular application was to create a directory instead, and have each call create a new file in that directory, then compare the number of files to the range of the loop. Still kind of hacky, and not sure how well that would scale, but it worked for me.</p>
-    <p><cite>Comment by Kevin &#8212; October 11, 2011 @ <a href="#comment-680">2:23 pm</a></cite></p>
-    </li>
+<p><cite>Comment by Kevin &#8212; October 11, 2011 @ <a href="#comment-680">2:23 pm</a></cite></p>
+</li>
 
-    <li class="comment byuser comment-author-admin bypostauthor odd alt thread-odd thread-alt depth-1" id="comment-693">
-    <p>Kevin: I have used this script extensively with no problems, although due to its hacky nature, it's not surprising that some version of MATLAB on some operating system might fail. Your solution is similarly hacky, but as long as you're not nearing the limit of the number of files in a directory, it sounds like it should work. You should share your version with others in case someone else has the same problem: <a href="https://gist.github.com/" rel="nofollow">https://gist.github.com/</a></p>
-    <p><cite>Comment by <a href='http://www.jeremyscheff.com/' rel='external nofollow' class='url'>Jeremy Scheff</a> &#8212; October 12, 2011 @ <a href="#comment-693">10:31 am</a></cite></p>
-    </li>
+<li class="comment byuser comment-author-admin bypostauthor odd alt thread-odd thread-alt depth-1" id="comment-693">
+<p>Kevin: I have used this script extensively with no problems, although due to its hacky nature, it's not surprising that some version of MATLAB on some operating system might fail. Your solution is similarly hacky, but as long as you're not nearing the limit of the number of files in a directory, it sounds like it should work. You should share your version with others in case someone else has the same problem: <a href="https://gist.github.com/" rel="nofollow">https://gist.github.com/</a></p>
+<p><cite>Comment by <a href='http://www.jeremyscheff.com/' rel='external nofollow' class='url'>Jeremy Scheff</a> &#8212; October 12, 2011 @ <a href="#comment-693">10:31 am</a></cite></p>
+</li>
 
-    <li class="comment even thread-even depth-1" id="comment-773">
-    <p>Dear Jeremy Scheff,</p>
+<li class="comment even thread-even depth-1" id="comment-773">
+<p>Dear Jeremy Scheff,</p>
 <p>I found a solution to your &#8216;pretty text progress bar' problem:</p>
 <p>%Parameters<br />
 length_waitbar = 50;<br />
@@ -133,45 +133,45 @@ if matlabpool(&#8216;size') ==0; matlabpool; end<br />
 parfor_progress(nr_loops);<br />
 disp([&#8216;Progress:' char(10) repmat(&#8216; &#8216;,1,length_waitbar)]);<br />
 parfor i = 1:nr_loops<br />
-    pause(rand) % Calculations<br />
-    percent = parfor_progress;<br />
-    disp([repmat(char(8),1,(length_waitbar+2)) char(10) repmat(&#8216;.',1,round(percent*length_waitbar/100))...<br />
-        repmat(&#8216;*',1,length_waitbar-round(percent*length_waitbar/100))]);<br />
+pause(rand) % Calculations<br />
+percent = parfor_progress;<br />
+disp([repmat(char(8),1,(length_waitbar+2)) char(10) repmat(&#8216;.',1,round(percent*length_waitbar/100))...<br />
+repmat(&#8216;*',1,length_waitbar-round(percent*length_waitbar/100))]);<br />
 end<br />
 parfor_progress(0);</p>
 <p>Thanks for your &#8216;parfor_progress.m' file.</p>
 <p>Best regards,</p>
 <p>Ben Aernouts</p>
-    <p><cite>Comment by <a href='http://www.kuleuven.be/wieiswie/en/person/u0072735' rel='external nofollow' class='url'>Ben Aernouts</a> &#8212; October 20, 2011 @ <a href="#comment-773">10:59 am</a></cite></p>
-    </li>
+<p><cite>Comment by <a href='http://www.kuleuven.be/wieiswie/en/person/u0072735' rel='external nofollow' class='url'>Ben Aernouts</a> &#8212; October 20, 2011 @ <a href="#comment-773">10:59 am</a></cite></p>
+</li>
 
-    <li class="comment byuser comment-author-admin bypostauthor odd alt thread-odd thread-alt depth-1" id="comment-817">
-    <p>Ben: Thanks for your pretty progress bar. I swear I tried something very similar and couldn't get it to work. But yours does seem to work. I prettied it up even further, integrated it into the main function, and updated my blog post. If someone wants to do even better, an estimate of time remaining could still be added...</p>
-    <p><cite>Comment by <a href='http://www.jeremyscheff.com/' rel='external nofollow' class='url'>Jeremy Scheff</a> &#8212; October 25, 2011 @ <a href="#comment-817">11:50 pm</a></cite></p>
-    </li>
+<li class="comment byuser comment-author-admin bypostauthor odd alt thread-odd thread-alt depth-1" id="comment-817">
+<p>Ben: Thanks for your pretty progress bar. I swear I tried something very similar and couldn't get it to work. But yours does seem to work. I prettied it up even further, integrated it into the main function, and updated my blog post. If someone wants to do even better, an estimate of time remaining could still be added...</p>
+<p><cite>Comment by <a href='http://www.jeremyscheff.com/' rel='external nofollow' class='url'>Jeremy Scheff</a> &#8212; October 25, 2011 @ <a href="#comment-817">11:50 pm</a></cite></p>
+</li>
 
-    <li class="comment even thread-even depth-1" id="comment-12815">
-    <p>Good work! Excellent!</p>
-    <p><cite>Comment by Eric Lee &#8212; March 23, 2012 @ <a href="#comment-12815">4:08 am</a></cite>  |<a class="comment-edit-link" href="http://dumbmatter.com/wp-admin/comment.php?action=editcomment&#038;c=12815">Edit this</a></p>
-    </li>
+<li class="comment even thread-even depth-1" id="comment-12815">
+<p>Good work! Excellent!</p>
+<p><cite>Comment by Eric Lee &#8212; March 23, 2012 @ <a href="#comment-12815">4:08 am</a></cite>  |<a class="comment-edit-link" href="http://dumbmatter.com/wp-admin/comment.php?action=editcomment&#038;c=12815">Edit this</a></p>
+</li>
 
-    <li class="comment odd alt thread-odd thread-alt depth-1" id="comment-17964">
-    <p>Very nice work! It makes simulation of complicated experiments sufferable. Thank you!</p>
-    <p><cite>Comment by Emil &#8212; April 25, 2012 @ <a href="#comment-17964">11:55 am</a></cite></p>
-    </li>
+<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-17964">
+<p>Very nice work! It makes simulation of complicated experiments sufferable. Thank you!</p>
+<p><cite>Comment by Emil &#8212; April 25, 2012 @ <a href="#comment-17964">11:55 am</a></cite></p>
+</li>
 
-    <li class="comment even thread-even depth-1" id="comment-38018">
-    <p>Hi,</p>
+<li class="comment even thread-even depth-1" id="comment-38018">
+<p>Hi,</p>
 <p>I added code that calculates and displays the estimated time remaining by saving the start time in the parfor_progress.txt file.</p>
 <p><a href="http://cl.ly/2b2O1F3x1i3a0r231p3x" rel="nofollow">http://cl.ly/2b2O1F3x1i3a0r231p3x</a></p>
 <p>-Albert</p>
-    <p><cite>Comment by <a href='http://www.aonicc.com' rel='external nofollow' class='url'>Albert Wu</a> &#8212; July 16, 2012 @ <a href="#comment-38018">4:40 pm</a></cite></p>
-    </li>
+<p><cite>Comment by <a href='http://www.aonicc.com' rel='external nofollow' class='url'>Albert Wu</a> &#8212; July 16, 2012 @ <a href="#comment-38018">4:40 pm</a></cite></p>
+</li>
 
-    <li class="comment odd alt thread-odd thread-alt depth-1" id="comment-38023">
-    <p>Oops, fixed a bug. Here's the new url: <a href="http://cl.ly/1D2x3F0r0u2L0q293u2h" rel="nofollow">http://cl.ly/1D2x3F0r0u2L0q293u2h</a></p>
-    <p><cite>Comment by <a href='http://www.aonicc.com' rel='external nofollow' class='url'>Albert Wu</a> &#8212; July 16, 2012 @ <a href="#comment-38023">4:46 pm</a></cite></p>
-    </li>
+<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-38023">
+<p>Oops, fixed a bug. Here's the new url: <a href="http://cl.ly/1D2x3F0r0u2L0q293u2h" rel="nofollow">http://cl.ly/1D2x3F0r0u2L0q293u2h</a></p>
+<p><cite>Comment by <a href='http://www.aonicc.com' rel='external nofollow' class='url'>Albert Wu</a> &#8212; July 16, 2012 @ <a href="#comment-38023">4:46 pm</a></cite></p>
+</li>
 
 
 </ol>

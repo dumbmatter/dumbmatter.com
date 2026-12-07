@@ -112,20 +112,20 @@ If you're setting the tooltip in a different place in your code than right where
 
 <ol id="commentlist">
 
-    <li class="comment even thread-even depth-1" id="comment-1670">
-    <p>How about a tutorial showing how to use gtk3 with css, which is the main feature of gtk3.</p>
-    <p><cite>Comment by craig &#8212; January 7, 2012 @ <a href="#comment-1670">6:49 pm</a></cite> </p>
-    </li>
+<li class="comment even thread-even depth-1" id="comment-1670">
+<p>How about a tutorial showing how to use gtk3 with css, which is the main feature of gtk3.</p>
+<p><cite>Comment by craig &#8212; January 7, 2012 @ <a href="#comment-1670">6:49 pm</a></cite> </p>
+</li>
 
-    <li class="comment odd alt thread-odd thread-alt depth-1" id="comment-14745">
-    <p>In the meanwhile you can use widget.set_tooltip_text(aString) for setting a tooltip text for all widgets, as it inherits from class gtk.Widget:</p>
+<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-14745">
+<p>In the meanwhile you can use widget.set_tooltip_text(aString) for setting a tooltip text for all widgets, as it inherits from class gtk.Widget:</p>
 <p>column = gtk.TreeViewColumn()<br />
 column_header = gtk.Label(&#8216;Column Header')<br />
 column_header.set_tooltip_text(&#8216;TOOLTIP TEXT')<br />
 column_header.show()<br />
 column.set_widget(column_header)</p>
-    <p><cite>Comment by Chris X. &#8212; April 2, 2012 @ <a href="#comment-14745">4:52 pm</a></cite> </p>
-    </li>
+<p><cite>Comment by Chris X. &#8212; April 2, 2012 @ <a href="#comment-14745">4:52 pm</a></cite> </p>
+</li>
 
 
 </ol>

@@ -35,26 +35,26 @@ title: "My previous life as a programmer/entrepreneur - Part 6: The shadier the 
 
 <ol id="commentlist">
 
-    <li class="comment even thread-even depth-1" id="comment-1367">
-    <p>very interesting, I always wondered what the relationship was with those student loan footer links.  Looks like you made some good calls along the way, 2years revenue is a great price!   Impressive</p>
-    <p><cite>Comment by mark &#8212; December 20, 2011 @ <a href="#comment-1367">2:39 pm</a></cite> </p>
-    </li>
+<li class="comment even thread-even depth-1" id="comment-1367">
+<p>very interesting, I always wondered what the relationship was with those student loan footer links.  Looks like you made some good calls along the way, 2years revenue is a great price!   Impressive</p>
+<p><cite>Comment by mark &#8212; December 20, 2011 @ <a href="#comment-1367">2:39 pm</a></cite> </p>
+</li>
 
-    <li class="comment byuser comment-author-admin bypostauthor odd alt thread-odd thread-alt depth-1" id="comment-1396">
-    <p>Mark, I only reveal my secrets when they stop making money for me 🙂</p>
-    <p><cite>Comment by <a href='http://www.jeremyscheff.com/' rel='external nofollow' class='url'>Jeremy Scheff</a> &#8212; December 22, 2011 @ <a href="#comment-1396">11:55 pm</a></cite> </p>
-    </li>
+<li class="comment byuser comment-author-admin bypostauthor odd alt thread-odd thread-alt depth-1" id="comment-1396">
+<p>Mark, I only reveal my secrets when they stop making money for me 🙂</p>
+<p><cite>Comment by <a href='http://www.jeremyscheff.com/' rel='external nofollow' class='url'>Jeremy Scheff</a> &#8212; December 22, 2011 @ <a href="#comment-1396">11:55 pm</a></cite> </p>
+</li>
 
-    <li class="comment even thread-even depth-1" id="comment-88664">
-    <p>Is part 7 ever going to be posted?</p>
-    <p><cite>Comment by Lauren &#8212; May 28, 2013 @ <a href="#comment-88664">6:30 pm</a></cite> </p>
-    </li>
+<li class="comment even thread-even depth-1" id="comment-88664">
+<p>Is part 7 ever going to be posted?</p>
+<p><cite>Comment by Lauren &#8212; May 28, 2013 @ <a href="#comment-88664">6:30 pm</a></cite> </p>
+</li>
 
-    <li class="comment odd alt thread-odd thread-alt depth-1" id="comment-97266">
-    <p>Yeah, I would also like to know if there will ever be a 7th part of your series. I was quite the nice read. 🙂</p>
+<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-97266">
+<p>Yeah, I would also like to know if there will ever be a 7th part of your series. I was quite the nice read. 🙂</p>
 <p>Cheers</p>
-    <p><cite>Comment by Keth &#8212; August 10, 2013 @ <a href="#comment-97266">4:47 pm</a></cite> </p>
-    </li>
+<p><cite>Comment by Keth &#8212; August 10, 2013 @ <a href="#comment-97266">4:47 pm</a></cite> </p>
+</li>
 
 
 </ol>

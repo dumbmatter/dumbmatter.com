@@ -39,10 +39,10 @@ title: "My previous life as a programmer/entrepreneur - Part 5: Getting fucked o
 
 <ol id="commentlist">
 
-    <li class="comment even thread-even depth-1" id="comment-326531">
-    <p>I am dead laughing at the list of all cell phones in the world hahaha</p>
-    <p><cite>Comment by <a href='http://iballup.com' rel='external nofollow' class='url'>Nelly</a> &#8212; October 14, 2016 @ <a href="#comment-326531">2:50 pm</a></cite> </p>
-    </li>
+<li class="comment even thread-even depth-1" id="comment-326531">
+<p>I am dead laughing at the list of all cell phones in the world hahaha</p>
+<p><cite>Comment by <a href='http://iballup.com' rel='external nofollow' class='url'>Nelly</a> &#8212; October 14, 2016 @ <a href="#comment-326531">2:50 pm</a></cite> </p>
+</li>
 
 
 </ol>
